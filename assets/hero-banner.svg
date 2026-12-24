@@ -1,0 +1,238 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" shape-rendering="crispEdges">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <defs>
+    <g id="laptop">
+      <rect x="10" y="0" width="50" height="5" fill="#8b949e"/>
+      <rect x="5" y="5" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="5" width="50" height="5" fill="#0d1117"/>
+      <rect x="60" y="5" width="5" height="5" fill="#8b949e"/>
+      <rect x="5" y="10" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="10" width="5" height="5" fill="#0d1117"/>
+      <rect x="15" y="10" width="20" height="5" fill="#3fb950"/>
+      <rect x="45" y="10" width="15" height="5" fill="#0d1117"/>
+      <rect x="60" y="10" width="5" height="5" fill="#8b949e"/>
+      <rect x="5" y="15" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="15" width="5" height="5" fill="#0d1117"/>
+      <rect x="15" y="15" width="25" height="5" fill="#3fb950"/>
+      <rect x="45" y="15" width="15" height="5" fill="#0d1117"/>
+      <rect x="60" y="15" width="5" height="5" fill="#8b949e"/>
+      <rect x="5" y="20" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="20" width="5" height="5" fill="#0d1117"/>
+      <rect x="15" y="20" width="15" height="5" fill="#58a6ff"/>
+      <rect x="45" y="20" width="15" height="5" fill="#0d1117"/>
+      <rect x="60" y="20" width="5" height="5" fill="#8b949e"/>
+      <rect x="5" y="25" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="25" width="50" height="5" fill="#0d1117"/>
+      <rect x="60" y="25" width="5" height="5" fill="#8b949e"/>
+      <rect x="10" y="30" width="50" height="5" fill="#8b949e"/>
+      <rect x="5" y="35" width="60" height="5" fill="#c9d1d9"/>
+      <rect x="0" y="40" width="15" height="5" fill="#c9d1d9"/>
+      <rect x="15" y="40" width="40" height="5" fill="#484f58"/>
+      <rect x="55" y="40" width="15" height="5" fill="#c9d1d9"/>
+      <rect x="0" y="45" width="70" height="5" fill="#c9d1d9"/>
+      <rect x="5" y="50" width="60" height="5" fill="#484f58"/>
+    </g>
+    <g id="phone">
+      <rect x="4" y="0" width="24" height="4" fill="#8b949e"/>
+      <rect x="0" y="4" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="4" width="24" height="4" fill="#0d1117"/>
+      <rect x="28" y="4" width="4" height="4" fill="#8b949e"/>
+      <rect x="0" y="8" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="8" width="4" height="4" fill="#0d1117"/>
+      <rect x="8" y="8" width="16" height="4" fill="#3fb950"/>
+      <rect x="24" y="8" width="4" height="4" fill="#0d1117"/>
+      <rect x="28" y="8" width="4" height="4" fill="#8b949e"/>
+      <rect x="0" y="12" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="12" width="4" height="4" fill="#0d1117"/>
+      <rect x="8" y="12" width="8" height="4" fill="#58a6ff"/>
+      <rect x="24" y="12" width="4" height="4" fill="#0d1117"/>
+      <rect x="28" y="12" width="4" height="4" fill="#8b949e"/>
+      <rect x="0" y="16" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="16" width="24" height="4" fill="#0d1117"/>
+      <rect x="28" y="16" width="4" height="4" fill="#8b949e"/>
+      <rect x="0" y="20" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="20" width="24" height="4" fill="#0d1117"/>
+      <rect x="28" y="20" width="4" height="4" fill="#8b949e"/>
+      <rect x="0" y="24" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="24" width="8" height="4" fill="#0d1117"/>
+      <rect x="12" y="24" width="8" height="4" fill="#484f58"/>
+      <rect x="20" y="24" width="8" height="4" fill="#0d1117"/>
+      <rect x="28" y="24" width="4" height="4" fill="#8b949e"/>
+      <rect x="4" y="28" width="24" height="4" fill="#8b949e"/>
+    </g>
+    <g id="shield">
+      <rect x="10" y="0" width="35" height="5" fill="#58a6ff"/>
+      <rect x="5" y="5" width="5" height="5" fill="#58a6ff"/>
+      <rect x="10" y="5" width="35" height="5" fill="#1f6feb"/>
+      <rect x="45" y="5" width="5" height="5" fill="#58a6ff"/>
+      <rect x="0" y="10" width="5" height="5" fill="#58a6ff"/>
+      <rect x="5" y="10" width="15" height="5" fill="#1f6feb"/>
+      <rect x="20" y="10" width="15" height="5" fill="#58a6ff"/>
+      <rect x="35" y="10" width="15" height="5" fill="#1f6feb"/>
+      <rect x="50" y="10" width="5" height="5" fill="#58a6ff"/>
+      <rect x="0" y="15" width="5" height="5" fill="#58a6ff"/>
+      <rect x="5" y="15" width="10" height="5" fill="#1f6feb"/>
+      <rect x="15" y="15" width="5" height="5" fill="#58a6ff"/>
+      <rect x="20" y="15" width="15" height="5" fill="#1f6feb"/>
+      <rect x="35" y="15" width="5" height="5" fill="#58a6ff"/>
+      <rect x="40" y="15" width="10" height="5" fill="#1f6feb"/>
+      <rect x="50" y="15" width="5" height="5" fill="#58a6ff"/>
+      <rect x="0" y="20" width="5" height="5" fill="#58a6ff"/>
+      <rect x="5" y="20" width="10" height="5" fill="#1f6feb"/>
+      <rect x="15" y="20" width="5" height="5" fill="#58a6ff"/>
+      <rect x="20" y="20" width="15" height="5" fill="#1f6feb"/>
+      <rect x="35" y="20" width="5" height="5" fill="#58a6ff"/>
+      <rect x="40" y="20" width="10" height="5" fill="#1f6feb"/>
+      <rect x="50" y="20" width="5" height="5" fill="#58a6ff"/>
+      <rect x="5" y="25" width="5" height="5" fill="#58a6ff"/>
+      <rect x="10" y="25" width="35" height="5" fill="#1f6feb"/>
+      <rect x="45" y="25" width="5" height="5" fill="#58a6ff"/>
+      <rect x="10" y="30" width="5" height="5" fill="#58a6ff"/>
+      <rect x="15" y="30" width="25" height="5" fill="#1f6feb"/>
+      <rect x="40" y="30" width="5" height="5" fill="#58a6ff"/>
+      <rect x="15" y="35" width="5" height="5" fill="#58a6ff"/>
+      <rect x="20" y="35" width="15" height="5" fill="#1f6feb"/>
+      <rect x="35" y="35" width="5" height="5" fill="#58a6ff"/>
+      <rect x="20" y="40" width="15" height="5" fill="#58a6ff"/>
+    </g>
+    <g id="vps">
+      <rect x="6" y="0" width="48" height="6" fill="#8b949e"/>
+      <rect x="0" y="6" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="6" width="48" height="6" fill="#21262d"/>
+      <rect x="54" y="6" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="12" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="12" width="6" height="6" fill="#21262d"/>
+      <rect x="12" y="12" width="24" height="6" fill="#0d1117"/>
+      <rect x="36" y="12" width="6" height="6" fill="#3fb950"/>
+      <rect x="42" y="12" width="6" height="6" fill="#0d1117"/>
+      <rect x="48" y="12" width="6" height="6" fill="#21262d"/>
+      <rect x="54" y="12" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="18" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="18" width="48" height="6" fill="#21262d"/>
+      <rect x="54" y="18" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="24" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="24" width="6" height="6" fill="#21262d"/>
+      <rect x="12" y="24" width="24" height="6" fill="#0d1117"/>
+      <rect x="36" y="24" width="6" height="6" fill="#3fb950"/>
+      <rect x="42" y="24" width="6" height="6" fill="#0d1117"/>
+      <rect x="48" y="24" width="6" height="6" fill="#21262d"/>
+      <rect x="54" y="24" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="30" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="30" width="48" height="6" fill="#21262d"/>
+      <rect x="54" y="30" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="36" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="36" width="6" height="6" fill="#21262d"/>
+      <rect x="12" y="36" width="24" height="6" fill="#0d1117"/>
+      <rect x="36" y="36" width="6" height="6" fill="#3fb950"/>
+      <rect x="42" y="36" width="6" height="6" fill="#0d1117"/>
+      <rect x="48" y="36" width="6" height="6" fill="#21262d"/>
+      <rect x="54" y="36" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="42" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="42" width="48" height="6" fill="#21262d"/>
+      <rect x="54" y="42" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="48" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="48" width="6" height="6" fill="#21262d"/>
+      <rect x="12" y="48" width="36" height="6" fill="#30363d"/>
+      <rect x="48" y="48" width="6" height="6" fill="#21262d"/>
+      <rect x="54" y="48" width="6" height="6" fill="#8b949e"/>
+      <rect x="0" y="54" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="54" width="48" height="6" fill="#21262d"/>
+      <rect x="54" y="54" width="6" height="6" fill="#8b949e"/>
+      <rect x="6" y="60" width="48" height="6" fill="#8b949e"/>
+    </g>
+    <g id="globe">
+      <rect x="18" y="0" width="30" height="6" fill="#388bfd"/>
+      <rect x="12" y="6" width="12" height="6" fill="#388bfd"/>
+      <rect x="24" y="6" width="24" height="6" fill="#3fb950"/>
+      <rect x="48" y="6" width="6" height="6" fill="#388bfd"/>
+      <rect x="6" y="12" width="12" height="6" fill="#388bfd"/>
+      <rect x="18" y="12" width="18" height="6" fill="#3fb950"/>
+      <rect x="36" y="12" width="12" height="6" fill="#1f6feb"/>
+      <rect x="48" y="12" width="12" height="6" fill="#388bfd"/>
+      <rect x="0" y="18" width="12" height="6" fill="#388bfd"/>
+      <rect x="12" y="18" width="12" height="6" fill="#3fb950"/>
+      <rect x="24" y="18" width="24" height="6" fill="#1f6feb"/>
+      <rect x="48" y="18" width="12" height="6" fill="#3fb950"/>
+      <rect x="60" y="18" width="6" height="6" fill="#388bfd"/>
+      <rect x="0" y="24" width="12" height="6" fill="#388bfd"/>
+      <rect x="12" y="24" width="36" height="6" fill="#1f6feb"/>
+      <rect x="48" y="24" width="12" height="6" fill="#3fb950"/>
+      <rect x="60" y="24" width="6" height="6" fill="#388bfd"/>
+      <rect x="0" y="30" width="12" height="6" fill="#388bfd"/>
+      <rect x="12" y="30" width="6" height="6" fill="#1f6feb"/>
+      <rect x="18" y="30" width="12" height="6" fill="#3fb950"/>
+      <rect x="30" y="30" width="18" height="6" fill="#1f6feb"/>
+      <rect x="48" y="30" width="12" height="6" fill="#3fb950"/>
+      <rect x="60" y="30" width="6" height="6" fill="#388bfd"/>
+      <rect x="0" y="36" width="12" height="6" fill="#388bfd"/>
+      <rect x="12" y="36" width="6" height="6" fill="#1f6feb"/>
+      <rect x="18" y="36" width="12" height="6" fill="#3fb950"/>
+      <rect x="30" y="36" width="24" height="6" fill="#1f6feb"/>
+      <rect x="54" y="36" width="12" height="6" fill="#388bfd"/>
+      <rect x="0" y="42" width="12" height="6" fill="#388bfd"/>
+      <rect x="12" y="42" width="36" height="6" fill="#1f6feb"/>
+      <rect x="48" y="42" width="6" height="6" fill="#3fb950"/>
+      <rect x="54" y="42" width="12" height="6" fill="#388bfd"/>
+      <rect x="6" y="48" width="12" height="6" fill="#388bfd"/>
+      <rect x="18" y="48" width="18" height="6" fill="#1f6feb"/>
+      <rect x="36" y="48" width="18" height="6" fill="#3fb950"/>
+      <rect x="54" y="48" width="6" height="6" fill="#388bfd"/>
+      <rect x="12" y="54" width="12" height="6" fill="#388bfd"/>
+      <rect x="24" y="54" width="24" height="6" fill="#3fb950"/>
+      <rect x="48" y="54" width="6" height="6" fill="#388bfd"/>
+      <rect x="18" y="60" width="30" height="6" fill="#388bfd"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="1200" height="300" fill="#0d1117"/>
+  <rect x="2" y="2" width="1196" height="296" fill="none" stroke="#30363d" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="6" fill="#3fb950"/>
+
+  <!-- Subtle retro terminal dot grid -->
+  <rect x="24" y="26" width="12" height="12" fill="#f85149"/>
+  <rect x="44" y="26" width="12" height="12" fill="#d29922"/>
+  <rect x="64" y="26" width="12" height="12" fill="#3fb950"/>
+  <text x="92" y="37" fill="#8b949e" font-size="12">~/self-hosted-vps-vpn/tailscale-exit-node</text>
+
+  <!-- Title block (left) -->
+  <text x="44" y="102" fill="#e6edf3" font-size="30" font-weight="700" letter-spacing="0.5">BUILD YOUR OWN</text>
+  <text x="44" y="140" fill="#3fb950" font-size="30" font-weight="700" letter-spacing="0.5">VPS VPN WITH TAILSCALE</text>
+  <text x="44" y="176" fill="#8b949e" font-size="13">Provider-neutral Linux VPS setup, exit-node routing,</text>
+  <text x="44" y="196" fill="#8b949e" font-size="13">leak verification, kill-switch limits, and safe recovery.</text>
+
+  <!-- Tags -->
+  <rect x="44" y="222" width="108" height="26" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="98" y="239" text-anchor="middle" fill="#58a6ff" font-size="11">UBUNTU LTS</text>
+  <rect x="162" y="222" width="108" height="26" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="216" y="239" text-anchor="middle" fill="#3fb950" font-size="11">WIREGUARD</text>
+  <rect x="280" y="222" width="194" height="26" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="377" y="239" text-anchor="middle" fill="#e3b341" font-size="11" font-weight="700">NO PUBLIC PROXY SERVICE</text>
+
+  <!-- Pixel scene box (right) -->
+  <rect x="520" y="54" width="644" height="212" fill="#161b22" stroke="#30363d" stroke-width="2"/>
+  <rect x="532" y="66" width="620" height="188" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Encrypted tunnel line -->
+  <line x1="658" y1="158" x2="880" y2="158" stroke="#3fb950" stroke-width="6"/>
+  <rect x="692" y="153" width="10" height="10" fill="#7ee787"/>
+  <rect x="740" y="153" width="10" height="10" fill="#7ee787"/>
+  <rect x="836" y="153" width="10" height="10" fill="#7ee787"/>
+  <line x1="948" y1="158" x2="1054" y2="158" stroke="#58a6ff" stroke-width="6"/>
+  <rect x="996" y="153" width="10" height="10" fill="#79c0ff"/>
+
+  <!-- Sprites -->
+  <use href="#laptop" x="556" y="128"/>
+  <use href="#phone"  x="628" y="154"/>
+  <use href="#shield" x="768" y="136"/>
+  <use href="#vps"    x="884" y="124"/>
+  <use href="#globe"  x="1058" y="124"/>
+
+  <!-- Labels -->
+  <text x="608" y="218" text-anchor="middle" fill="#8b949e" font-size="12">YOUR DEVICES</text>
+  <text x="795" y="114" text-anchor="middle" fill="#3fb950" font-size="12" font-weight="700">ENCRYPTED TUNNEL</text>
+  <text x="795" y="218" text-anchor="middle" fill="#58a6ff" font-size="12">FIREWALL</text>
+  <text x="914" y="218" text-anchor="middle" fill="#8b949e" font-size="12">LINUX VPS</text>
+  <text x="1091" y="218" text-anchor="middle" fill="#8b949e" font-size="12">INTERNET</text>
+</svg>
